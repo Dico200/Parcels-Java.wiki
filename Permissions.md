@@ -3,7 +3,7 @@
 | Using commands that require admin permissions          	| parcels.admin.manage             	|
 | Bypassing being banned from parcels                    	| parcels.admin.bypass             	|
 | Building and using WorldEdit anywhere (also on paths)  	| parcels.admin.buildanywhere      	|
-| Getting an amount of parcels, up to a limit of: (max 255)     | parcels.limit.<amount>                |
+| Getting an amount of parcels, up to a limit of: (max 255)     | parcels.limit.\<amount\>                |
 | Getting unlimited parcels                                     | parcels.limit.*                       |
 | Use of the command /parcel (just an info page)         	| parcels.command                  	|
 | Use of the command /parcel auto                        	| parcels.command.auto             	|
