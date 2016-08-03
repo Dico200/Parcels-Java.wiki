@@ -10,13 +10,15 @@ To import data from PlotMe, take the following steps:
 1. Add or edit the entry for the new or existing world to use the exact same generator settings as PlotMe. It is VERY important to get this right, there should be some instructions in the default configuration file.
 1. Scroll down to the bottom and find the `import-plotme-settings` section.
 1. Set enabled to `true`.
-1. Under `import-plotme-settings.worlds`, there should be an entry. The key of this entry must be the name of the PlotMe world, and the value behind it must be the name of the Parcels world. These can be the same. Example: If your PlotMe world was named `plotworld`, and your Parcels world is named `Parcels`, enter the following: 
+1. Under `import-plotme-settings.worlds`, there should be an entry. The key of this entry must be the name of the PlotMe world, and the value behind it must be the name of the Parcels world. These can be the same. An example can be found below these instructions.
+1. Make sure that these plugins are installed: PlotMe, PlotMe-DefaultGenerator, Parcels
+1. Run your server and hope that there are no errors. If there are, try to fix the problem and make sure to set `import-plotme-settings.enabled` to true again if you want to give it another attempt.
+1. Remove the old PlotMe world from the PlotMe and PlotMe-DefaultGenerator configuration files and restart your server.
+
+The example Parcels configuration section:
 ```
 import-plotme-settings:
   enabled: true
   worlds:
     plotworld: Parcels
 ```
-9. Make sure that these plugins are installed: PlotMe, PlotMe-DefaultGenerator, Parcels
-10. Run your server and hope that there are no errors. If there are, try to fix the problem and make sure to set `import-plotme-settings.enabled` to true again if you want to give it another attempt.
-11. Remove the old PlotMe world from the PlotMe and PlotMe-DefaultGenerator configuration files and restart your server.
