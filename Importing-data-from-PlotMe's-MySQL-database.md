@@ -2,6 +2,7 @@ Parcels allows server owners to migrate from PlotMe, however, it requires a bit 
 It should be able to import from all plotme versions in history, but if it doesn't work, try updating PlotMe to a recent version first.
 
 To import data from PlotMe, take the following steps:
+
 1. Make sure your server is not running
 1. Decide the world name that you want to use (up to 32 characters);
 1. If the world name is not the same as the PlotMe world name, make a copy of the PlotMe world folder and rename it to the new world name;
