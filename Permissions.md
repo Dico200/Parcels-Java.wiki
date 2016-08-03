@@ -31,4 +31,4 @@
 | Use of the command `/parcel clear`                       	| parcels.command.clear            	|
 | Use of the command `/parcel swap`                        	| parcels.command.swap             	|
 | Use of the command `/parcel tpworld` (doesn't grant world perms)| parcels.command.tpworld            	|
-| Use of `/parcel tpworld` to tp to <world>                     | parcels.command.tpworld.<world>       |
+| Use of `/parcel tpworld` to tp to \<world\>                   | parcels.command.tpworld.\<world\>     |
