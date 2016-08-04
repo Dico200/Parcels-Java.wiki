@@ -26,9 +26,12 @@
 | Use of the command `/parcel global unban`                	| parcels.command.global.unban     	|
 | Use of the command `/parcel setowner`                    	| parcels.command.setowner         	|
 | Use of the command `/parcel dispose`                     	| parcels.command.dispose          	|
-| Use of the command `/parcel reset`                       	| parcels.command.reset            	|
 | Use of the command `/parcel tp`                          	| parcels.command.tp               	|
+| Use of the command `/parcel reset`                       	| parcels.command.reset            	|
 | Use of the command `/parcel clear`                       	| parcels.command.clear            	|
 | Use of the command `/parcel swap`                        	| parcels.command.swap             	|
+| Use of the command `/parcel random`                           | parcels.command.random               	|
+| Adding [owner] argument to `/parcel random`                   | parcels.command.random.specific       |
+| Use of the command `/parcel setbiome`                         | parcels.command.setbiome              |
 | Use of the command `/parcel tpworld` (doesn't grant world perms)| parcels.command.tpworld            	|
 | Use of `/parcel tpworld` to tp to \<world\>                   | parcels.command.tpworld.\<world\>     |
