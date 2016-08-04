@@ -7,7 +7,7 @@ To import data from PlotMe, take the following steps:
 1. Decide the world name that you want to use (up to 32 characters);
 1. If the world name is not the same as the PlotMe world name, make a copy of the PlotMe world folder and rename it to the new world name;
 1. Open your Parcels config.yml
-1. Add or edit the entry for the new or existing world to use the exact same generator settings as PlotMe. It is VERY important to get this right, there should be some instructions in the default configuration file.
+1. Add or edit the entry for the new or existing world to use the exact same generator settings as PlotMe. It is VERY important to get this right, there should be some instructions in the default configuration file. DISCLAIMER: Make sure to lower the floor-height by 1.
 1. Scroll down to the bottom and find the `import-plotme-settings` section.
 1. Set enabled to `true`.
 1. Under `import-plotme-settings.worlds`, there should be an entry. The key of this entry must be the name of the PlotMe world, and the value behind it must be the name of the Parcels world. These can be the same. An example can be found below these instructions.
